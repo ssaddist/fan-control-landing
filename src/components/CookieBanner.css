@@ -1,0 +1,54 @@
+.cookies {
+  position: fixed;
+  z-index: 60;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: var(--gutter);
+  display: grid;
+  gap: var(--s-4);
+  max-width: 28rem;
+  padding: var(--s-5);
+  border-radius: var(--r-md);
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-2);
+  animation: cookies-in var(--dur-3) var(--ease-out) both;
+}
+
+.cookies__title {
+  font-size: var(--fs-15);
+  font-weight: var(--fw-semibold);
+}
+
+.cookies__text {
+  margin-top: var(--s-1);
+  font-size: var(--fs-13);
+  line-height: var(--lh-snug);
+  color: var(--color-text-2);
+}
+
+.cookies__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.cookies__btn {
+  flex: 1 1 auto;
+  min-height: 40px;
+  font-size: var(--fs-13);
+}
+
+@keyframes cookies-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (min-width: 768px) {
+  .cookies {
+    left: auto;
+    right: var(--gutter);
+  }
+}

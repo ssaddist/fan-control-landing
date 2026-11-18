@@ -1,0 +1,33 @@
+.lang {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--color-line);
+}
+
+.lang__btn {
+  min-width: 36px;
+  min-height: 32px;
+  padding-inline: var(--s-2);
+  border-radius: var(--r-xs);
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  letter-spacing: var(--tracking-label);
+  color: var(--color-text-3);
+  transition:
+    background-color var(--dur-1) var(--ease-out),
+    color var(--dur-1) var(--ease-out);
+}
+
+.lang__btn:hover {
+  color: var(--color-text);
+}
+
+.lang__btn[aria-pressed='true'] {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+
+.lang__btn:focus-visible {
+  border-radius: var(--r-xs);
+}

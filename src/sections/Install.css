@@ -1,0 +1,232 @@
+.install {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-10);
+  min-width: 0;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: var(--s-5);
+  padding-bottom: var(--s-10);
+}
+
+.step:last-child {
+  padding-bottom: 0;
+}
+
+.step:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 15.5px;
+  top: 40px;
+  bottom: var(--s-2);
+  width: 1px;
+  background: var(--color-line-strong);
+}
+
+.step__num {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--color-line-strong);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  color: var(--accent);
+}
+
+.step__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-3);
+  min-width: 0;
+  padding-top: 3px;
+}
+
+.step__title {
+  font-size: var(--fs-20);
+  font-weight: var(--fw-medium);
+  letter-spacing: -0.015em;
+  line-height: var(--lh-snug);
+}
+
+.step__text {
+  max-width: var(--measure);
+  color: var(--color-text-2);
+}
+
+.inline-cmd {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: var(--s-3);
+  max-width: 100%;
+  margin-top: var(--s-1);
+  padding: var(--s-1) var(--s-1) var(--s-1) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line-strong);
+}
+
+.inline-cmd code {
+  min-width: 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  font-size: var(--fs-13);
+}
+
+.terminal {
+  margin-top: var(--s-1);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line-strong);
+  overflow: hidden;
+}
+
+.terminal__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-2) var(--s-2) var(--s-4);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.terminal__dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.terminal__dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-line-strong);
+}
+
+.terminal__title {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  color: var(--color-text-3);
+  text-align: center;
+}
+
+.terminal__body {
+  padding: var(--s-4);
+  overflow-x: auto;
+  font-size: var(--fs-13);
+  line-height: 2;
+}
+
+.terminal__body:focus-visible {
+  border-radius: 0;
+}
+
+.terminal__line {
+  display: block;
+  white-space: pre;
+}
+
+.terminal__line::before {
+  content: '$ ';
+  color: var(--accent);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.install__note {
+  display: flex;
+  gap: var(--s-4);
+  padding: var(--s-5);
+  border-radius: var(--r-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  font-size: var(--fs-15);
+  color: var(--color-text-2);
+}
+
+.install__note-icon {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.install__note-title {
+  margin-bottom: var(--s-1);
+  font-size: var(--fs-15);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+}
+
+.download {
+  display: grid;
+  gap: var(--s-6);
+  padding: var(--s-6);
+  border-radius: var(--r-md);
+  border: 1px solid var(--accent-line);
+  background: var(--color-surface);
+}
+
+.download__title {
+  font-size: var(--fs-20);
+  font-weight: var(--fw-medium);
+  letter-spacing: -0.015em;
+}
+
+.download__text {
+  margin-top: var(--s-2);
+  font-size: var(--fs-15);
+  color: var(--color-text-2);
+}
+
+.download__actions {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-3);
+}
+
+.download__note {
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  color: var(--color-text-3);
+}
+
+.download__link {
+  color: var(--color-text-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--dur-1) var(--ease-out);
+}
+
+.download__link:hover {
+  color: var(--color-text);
+}
+
+.install__subtitle {
+  margin-top: var(--s-2);
+  margin-bottom: calc(var(--s-6) * -1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-3);
+}
+
+@media (min-width: 768px) {
+  .download {
+    padding: var(--s-8);
+  }
+}
