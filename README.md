@@ -34,7 +34,7 @@ npm run dev
 | Тексты                 | `src/data/locales/` — по файлу на язык, структура общая |
 | Ссылки и версия релиза | `src/data/links.js`                                     |
 | Цвета, шрифты, отступы | `src/styles/variables.css`                              |
-| Скриншоты              | `public/screens/`                                       |
+| Скриншоты              | `public/screens/` — по папке на язык приложения         |
 | Иконка и превью ссылки | `public/favicon.svg`, `public/og-image.png`             |
 | Мета-теги по умолчанию | `index.html`                                            |
 

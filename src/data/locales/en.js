@@ -51,11 +51,11 @@ export default {
     command: 'git clone https://github.com/ssaddist/FanControl.git && cd FanControl && ./build.sh --install',
     copyLabel: 'Copy the install command',
     primaryCta: { label: 'Download for Mac', href: RELEASE.dmgUrl },
-    downloadNote: `Version ${RELEASE.version} · .dmg · 2 MB · Apple Silicon`,
+    downloadNote: `Version ${RELEASE.version} · .dmg · 2.4 MB · Apple Silicon`,
     secondaryCta: { label: 'Source code on GitHub', href: REPO_URL },
     meta: ['Free', 'MIT', 'Swift', 'macOS 13+'],
     screenshot: {
-      src: '/screens/cooling.webp',
+      src: '/screens/en/cooling.webp',
       alt: 'FanControl window in the black-and-orange style: CPU at 84 °C, Auto mode, fans spun up to 5100 rpm',
     },
   },
@@ -124,8 +124,8 @@ export default {
         text: 'The temperature is smoothed over 10 seconds, and once the fans kick in they run for at least a minute.',
       },
       {
-        title: 'Two looks',
-        text: 'Classic purple and the new black-and-orange. Switch with the dots in the window corner — the app icon changes along with the style.',
+        title: 'Theme and language',
+        text: 'Black-and-orange or classic purple, English or Russian — all in the settings behind the gear. The app icon changes along with the theme.',
       },
       {
         title: 'Easy on the battery',
@@ -142,23 +142,23 @@ export default {
     index: '02',
     eyebrow: 'Interface',
     title: 'A new look. Everything on one screen.',
-    lead: 'A black-and-orange style that matches this site: monospaced numbers, one accent colour, nothing extra. The classic purple style is still there — one dot over. The app interface is in Russian.',
+    lead: 'A black-and-orange style that matches this site: monospaced numbers, one accent colour, nothing extra. Classic purple and the Russian interface are in the settings behind the gear.',
     label: 'FanControl screenshots',
     shots: [
       {
-        src: '/screens/auto.webp',
+        src: '/screens/en/auto.webp',
         title: 'Auto, idle',
         text: 'The CPU is cool, so macOS is in charge of the fans. The orange dot on the gauge is your threshold.',
         alt: 'FanControl window: 63 °C, Auto mode, 80 °C threshold, fans at 2300 rpm',
       },
       {
-        src: '/screens/max.webp',
+        src: '/screens/en/max.webp',
         title: 'Max',
         text: 'Both fans flat out. The gauge and status turn orange while cooling is on.',
         alt: 'FanControl window: 71 °C, Max mode, fans at 6500 rpm',
       },
       {
-        src: '/screens/system.webp',
+        src: '/screens/en/system.webp',
         title: 'System',
         text: 'Business as usual, with the temperature and fan speed in front of you. The sliders are disabled.',
         alt: 'FanControl window: 56 °C, System mode, fans stopped',
@@ -206,10 +206,10 @@ export default {
     lead: 'The ready-made build installs in a minute. Prefer building from source? That’s three steps.',
     download: {
       title: 'Ready-made build',
-      text: 'Open the .dmg and drag FanControl into Applications. Then click the fan icon in the menu bar and «Включить управление» (Enable control).',
+      text: 'Open the .dmg and drag FanControl into Applications. Then click the fan icon in the menu bar and «Enable fan control».',
       href: RELEASE.dmgUrl,
       button: `Download FanControl ${RELEASE.version}`,
-      note: '.dmg · 2 MB · macOS 13+ · Apple Silicon',
+      note: '.dmg · 2.4 MB · macOS 13+ · Apple Silicon',
       releases: { label: 'All releases on GitHub', href: RELEASE.pageUrl },
     },
     sourceTitle: 'Or build from source',
@@ -229,7 +229,7 @@ export default {
       },
       {
         title: 'Turn on fan control',
-        text: 'Click the fan icon, then «Включить управление» (Enable control), and enter your administrator password. The fancontrold background service installs, and you’re done.',
+        text: 'Click the fan icon, then «Enable fan control», and enter your administrator password. The fancontrold background service installs, and you’re done.',
       },
     ],
     gatekeeper: {
@@ -261,7 +261,7 @@ export default {
       },
       {
         q: 'Does the app work in the background?',
-        a: 'Yes. When you click «Включить управление» (Enable control), the fancontrold service is installed. It starts with your Mac, checks the temperature every 2 seconds and controls the fans even when the app window is closed.',
+        a: 'Yes. When you click «Enable fan control», the fancontrold service is installed. It starts with your Mac, checks the temperature every 2 seconds and controls the fans even when the app window is closed.',
       },
       {
         q: 'Why does it need an administrator password?',
@@ -269,7 +269,7 @@ export default {
       },
       {
         q: 'How do I undo everything?',
-        a: 'Pick System mode, or click «Удалить» (Remove) at the bottom of the app window: the service is removed and the fans go straight back to macOS control.',
+        a: 'Pick System mode, or click «Remove» at the bottom of the app window: the service is removed and the fans go straight back to macOS control.',
       },
       {
         q: 'Is it safe?',
