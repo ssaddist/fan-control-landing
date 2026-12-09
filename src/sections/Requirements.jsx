@@ -8,7 +8,7 @@ export default function Requirements() {
   return (
     <section id="requirements" className="section" aria-labelledby="requirements-title">
       <div className="container split">
-        <SectionHeading id="requirements-title" index={r.index} eyebrow={r.eyebrow} title={r.title} lead={r.lead} />
+        <SectionHeading id="requirements-title" eyebrow={r.eyebrow} title={r.title} lead={r.lead} />
         <dl className="spec-table">
           {r.rows.map((row) => (
             <div

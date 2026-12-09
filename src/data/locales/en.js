@@ -47,13 +47,9 @@ export default {
     kicker: 'macOS menu bar · Apple Silicon',
     title: 'FanControl',
     subtitle: 'A macOS menu bar app that spins up the fans when your CPU gets hot',
-    commandLabel: 'Or build from source in one line',
-    command: 'git clone https://github.com/ssaddist/FanControl.git && cd FanControl && ./build.sh --install',
-    copyLabel: 'Copy the install command',
     primaryCta: { label: 'Download for Mac', href: RELEASE.dmgUrl },
     downloadNote: `Version ${RELEASE.version} · .dmg · 2.4 MB · Apple Silicon`,
     secondaryCta: { label: 'Source code on GitHub', href: REPO_URL },
-    meta: ['Free', 'MIT', 'Swift', 'macOS 13+'],
     screenshot: {
       src: '/screens/en/cooling.webp',
       alt: 'FanControl window in the black-and-orange style: CPU at 84 °C, Auto mode, fans spun up to 5100 rpm',
@@ -98,7 +94,6 @@ export default {
   ],
 
   features: {
-    index: '01',
     eyebrow: 'Features',
     title: 'A tiny window that knows everything about heat',
     lead: 'FanControl lives in the menu bar, shows what your CPU is up to, and steps in only when it really has to.',
@@ -110,14 +105,6 @@ export default {
       {
         title: 'Both fans’ speed',
         text: 'Each fan icon spins faster the faster the fan itself is running.',
-      },
-      {
-        title: 'Three modes',
-        text: 'System, Auto and Max — switch with a single click right from the menu bar.',
-      },
-      {
-        title: 'Threshold and speed',
-        text: 'A 50–95 °C trigger threshold and the Auto fan speed, set with two sliders.',
       },
       {
         title: 'No flapping',
@@ -139,10 +126,9 @@ export default {
   },
 
   gallery: {
-    index: '02',
     eyebrow: 'Interface',
-    title: 'A new look. Everything on one screen.',
-    lead: 'A black-and-orange style that matches this site: monospaced numbers, one accent colour, nothing extra. Classic purple and the Russian interface are in the settings behind the gear.',
+    title: 'A new look, everything on one screen',
+    lead: 'A black-and-orange style: monospaced numbers, one accent colour, nothing extra. Classic purple and the Russian interface are in the settings behind the gear.',
     label: 'FanControl screenshots',
     shots: [
       {
@@ -167,9 +153,8 @@ export default {
   },
 
   modesSection: {
-    index: '03',
     eyebrow: 'Modes',
-    title: 'Three modes. One click.',
+    title: 'Three modes, one click',
     lead: 'Choose who controls the fans. The chart shows how each mode behaves under load.',
     tabsLabel: 'FanControl modes',
     chart: {
@@ -184,7 +169,6 @@ export default {
   },
 
   requirements: {
-    index: '04',
     eyebrow: 'Requirements',
     title: 'Built for Apple Silicon',
     lead: 'FanControl writes directly to the SMC system controller, so it only works on M-series Macs that have fans.',
@@ -200,7 +184,6 @@ export default {
   },
 
   install: {
-    index: '05',
     eyebrow: 'Install',
     title: 'Download it or build it yourself',
     lead: 'The ready-made build installs in a minute. Prefer building from source? That’s three steps.',
@@ -247,18 +230,9 @@ export default {
   },
 
   faq: {
-    index: '06',
     eyebrow: 'FAQ',
     title: 'Frequently asked questions',
     items: [
-      {
-        q: 'Does FanControl work on a MacBook Air?',
-        a: 'No. The MacBook Air has no fans — it’s passively cooled, so there’s nothing to control. MacBook Pro, Mac mini, Mac Studio and iMac with Apple Silicon are supported.',
-      },
-      {
-        q: 'Why does macOS block the app?',
-        a: 'The app isn’t signed with a paid Apple developer certificate. If you downloaded the .dmg, right-click FanControl → Open the first time (on macOS 15 and later: System Settings → Privacy & Security → Open Anyway). You only need to do this once. A copy you built yourself opens without asking.',
-      },
       {
         q: 'Does the app work in the background?',
         a: 'Yes. When you click «Enable fan control», the fancontrold service is installed. It starts with your Mac, checks the temperature every 2 seconds and controls the fans even when the app window is closed.',
@@ -279,7 +253,7 @@ export default {
   },
 
   finalCta: {
-    title: 'Keep your Mac cool.',
+    title: 'Keep your Mac cool',
     text: 'Free, open source and nothing extra — just the temperature, the fans and your threshold.',
     primary: { label: 'Download for Mac', href: RELEASE.dmgUrl },
     secondary: { label: 'Open on GitHub', href: REPO_URL },

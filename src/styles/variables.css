@@ -48,7 +48,6 @@
   --lh-tight: 1.05;
   --tracking-display: -0.045em;
   --tracking-heading: -0.03em;
-  --tracking-label: 0.08em;
 
   --s-1: 4px;
   --s-2: 8px;
@@ -79,7 +78,6 @@
   --shadow-2: 0 30px 80px -30px rgba(0, 0, 0, 0.8);
   --shot-w: 340px;
   --shot-ratio: 680 / 1224;
-  --shot-glow: radial-gradient(60% 50% at 50% 30%, rgba(255, 107, 61, 0.16), transparent 70%);
 
   --focus: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--accent);
 

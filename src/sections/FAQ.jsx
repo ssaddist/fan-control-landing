@@ -7,7 +7,7 @@ export default function FAQ() {
   return (
     <section id="faq" className="section" aria-labelledby="faq-title">
       <div className="container split">
-        <SectionHeading id="faq-title" index={faq.index} eyebrow={faq.eyebrow} title={faq.title} />
+        <SectionHeading id="faq-title" eyebrow={faq.eyebrow} title={faq.title} />
         <Accordion items={faq.items} />
       </div>
     </section>

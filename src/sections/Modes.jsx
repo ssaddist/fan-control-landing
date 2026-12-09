@@ -96,7 +96,6 @@ export default function Modes() {
         <div className="modes__aside">
           <SectionHeading
             id="modes-title"
-            index={modesSection.index}
             eyebrow={modesSection.eyebrow}
             title={modesSection.title}
             lead={modesSection.lead}

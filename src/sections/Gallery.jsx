@@ -11,7 +11,6 @@ export default function Gallery() {
         <div className="gallery__head">
           <SectionHeading
             id="interface-title"
-            index={gallery.index}
             eyebrow={gallery.eyebrow}
             title={gallery.title}
             lead={gallery.lead}

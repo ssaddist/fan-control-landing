@@ -9,11 +9,6 @@ function Terminal({ title, commands, copyLabel }) {
   return (
     <div className="terminal">
       <div className="terminal__bar">
-        <span className="terminal__dots" aria-hidden="true">
-          <span />
-          <span />
-          <span />
-        </span>
         <span className="terminal__title">{title}</span>
         <CopyButton text={commands.join('\n')} label={copyLabel} />
       </div>
@@ -37,7 +32,6 @@ export default function Install() {
       <div className="container split">
         <SectionHeading
           id="install-title"
-          index={install.index}
           eyebrow={install.eyebrow}
           title={install.title}
           lead={install.lead}

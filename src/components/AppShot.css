@@ -27,8 +27,6 @@
   font-family: var(--font-mono);
   font-size: var(--fs-12);
   line-height: var(--lh-snug);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
   text-align: center;
   color: var(--color-text-3);
 }

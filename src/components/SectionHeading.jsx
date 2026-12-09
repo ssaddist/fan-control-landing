@@ -1,13 +1,10 @@
 import './SectionHeading.css';
 
-export default function SectionHeading({ id, index, eyebrow, title, lead }) {
+export default function SectionHeading({ id, eyebrow, title, lead }) {
   return (
     <div className="section-heading">
       {eyebrow && (
-        <p className="section-heading__eyebrow">
-          {index && <span className="section-heading__index">{index}</span>}
-          {eyebrow}
-        </p>
+        <p className="section-heading__eyebrow">{eyebrow}</p>
       )}
       <h2 id={id} className="section-heading__title">
         {title}

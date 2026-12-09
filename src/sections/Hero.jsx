@@ -1,5 +1,4 @@
 import Button from '../components/Button.jsx';
-import CopyButton from '../components/CopyButton.jsx';
 import AppShot from '../components/AppShot.jsx';
 import { useContent } from '../lib/i18n.jsx';
 import './Hero.css';
@@ -25,22 +24,6 @@ export default function Hero() {
             </Button>
           </div>
           <p className="hero__download-note">{hero.downloadNote}</p>
-
-          <div className="hero__command">
-            <p className="hero__command-label">{hero.commandLabel}</p>
-            <div className="hero__command-box">
-              <code className="hero__command-text" tabIndex={0}>
-                {hero.command}
-              </code>
-              <CopyButton text={hero.command} label={hero.copyLabel} />
-            </div>
-          </div>
-
-          <ul className="hero__meta">
-            {hero.meta.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
         </div>
 
         <div className="hero__visual">

@@ -5,33 +5,14 @@
 }
 
 .section-heading__eyebrow {
-  display: flex;
-  align-items: center;
-  gap: var(--s-3);
   font-family: var(--font-mono);
   font-size: var(--fs-13);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-text-3);
-}
-
-.section-heading__index {
   color: var(--accent);
-}
-
-.section-heading__index::after {
-  content: '';
-  display: inline-block;
-  width: 24px;
-  height: 1px;
-  margin-left: var(--s-3);
-  vertical-align: middle;
-  background: var(--color-line-strong);
 }
 
 .section-heading__title {
   font-size: var(--fs-h2);
-  font-weight: var(--fw-semibold);
+  font-weight: var(--fw-medium);
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-heading);
   text-wrap: balance;
